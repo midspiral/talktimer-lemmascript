@@ -2,7 +2,7 @@
 
 Rules for AI coding agents working in this repo: a React talk timer whose domain logic (`src/domain.ts`) is formally verified with [LemmaScript](https://github.com/midspiral/LemmaScript) on the Dafny backend.
 
-How LemmaScript itself works — the two Dafny files, the additions-only rule, `regen`, how contracts translate, the Dafny workflow — is in [AGENTS_LEMMASCRIPT.md](AGENTS_LEMMASCRIPT.md). Read it before your first edit to `src/domain.ts` or any `.dfy` file. This file holds the rules specific to this repo.
+How LemmaScript itself works — the two Dafny files, the additions-only rule, `regen`, how contracts translate, the Dafny workflow — is in [LemmaScript/AGENTS.md](https://github.com/midspiral/LemmaScript/blob/main/AGENTS.md). Read it before your first edit to `src/domain.ts` or any `.dfy` file. This file holds the rules specific to this repo.
 
 ## Before every commit
 
